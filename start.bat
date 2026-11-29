@@ -1,6 +1,25 @@
 @echo off
-title Naukri Saathi - Local Demo
-echo Starting Naukri Saathi at http://localhost:8000
-echo Keep this window open while using the app.
-python -m http.server 8000
+cd /d "%~dp0"
+
+echo Checking Java compiler...
+javac -version
+
+if errorlevel 1 (
+    echo Java JDK is not installed.
+    pause
+    exit /b 1
+)
+
+echo Compiling Java server...
+javac NaukriSaathiServer.java
+
+if errorlevel 1 (
+    echo Compilation failed.
+    pause
+    exit /b 1
+)
+
+echo Starting Naukri Saathi...
+java NaukriSaathiServer
+
 pause
