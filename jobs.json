@@ -1,0 +1,345 @@
+[
+  {
+    "id": "NS001",
+    "company": "DemoTech Solutions",
+    "role": "Junior Java Developer",
+    "location": "Pune",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "MCA",
+      "Computer Engineering",
+      "Computer Science"
+    ],
+    "skills": [
+      "Core Java",
+      "OOP",
+      "SQL",
+      "JDBC"
+    ],
+    "min_year": 2024,
+    "description": "Entry-level role supporting Java application development and database tasks.",
+    "salary": "₹2.5–3.5 LPA (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS002",
+    "company": "SampleByte Systems",
+    "role": "Software Testing Trainee",
+    "location": "Pune",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "MCA",
+      "Computer Engineering"
+    ],
+    "skills": [
+      "Manual Testing",
+      "SQL",
+      "Test Cases"
+    ],
+    "min_year": 2024,
+    "description": "Trainee role focused on manual testing, test cases and defect reporting.",
+    "salary": "₹2.0–3.0 LPA (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS003",
+    "company": "DemoWeb Labs",
+    "role": "Frontend Developer Intern",
+    "location": "Remote",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "Any Graduate"
+    ],
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap"
+    ],
+    "min_year": 2023,
+    "description": "Build responsive web pages and maintain frontend components.",
+    "salary": "Stipend ₹8,000–12,000/month (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS004",
+    "company": "ExampleCloud Services",
+    "role": "SQL Support Associate",
+    "location": "Mumbai",
+    "experience": "0–1 year",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "B.Sc",
+      "Any Graduate"
+    ],
+    "skills": [
+      "SQL",
+      "MySQL",
+      "Excel"
+    ],
+    "min_year": 2023,
+    "description": "Assist with SQL queries, data checks and application support.",
+    "salary": "₹2.2–3.2 LPA (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS005",
+    "company": "DemoApps Studio",
+    "role": "Web Developer Trainee",
+    "location": "Nagpur",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "Computer Engineering",
+      "Any Graduate"
+    ],
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "min_year": 2024,
+    "description": "Create and update responsive websites under developer supervision.",
+    "salary": "₹2.0–2.8 LPA (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS006",
+    "company": "SampleAI Works",
+    "role": "Python Developer Intern",
+    "location": "Remote",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "MCA",
+      "Any Graduate"
+    ],
+    "skills": [
+      "Python",
+      "Programming",
+      "SQL"
+    ],
+    "min_year": 2024,
+    "description": "Assist with Python scripts and simple data-processing tasks.",
+    "salary": "Stipend ₹10,000/month (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS007",
+    "company": "DemoFinTech",
+    "role": "Application Support Trainee",
+    "location": "Pune",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "Any Graduate"
+    ],
+    "skills": [
+      "SQL",
+      "Troubleshooting",
+      "Communication"
+    ],
+    "min_year": 2023,
+    "description": "Support application users, investigate basic issues and document resolutions.",
+    "salary": "₹2.3–3.0 LPA (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS008",
+    "company": "Example Digital",
+    "role": "Junior QA Analyst",
+    "location": "Bengaluru",
+    "experience": "0–1 year",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "MCA",
+      "Computer Engineering"
+    ],
+    "skills": [
+      "Manual Testing",
+      "SQL",
+      "Bug Reporting"
+    ],
+    "min_year": 2024,
+    "description": "Execute test cases and report software defects to the engineering team.",
+    "salary": "₹2.8–3.8 LPA (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS009",
+    "company": "DemoCommerce",
+    "role": "Customer Technical Support",
+    "location": "Pune",
+    "experience": "Fresher",
+    "qualification": [
+      "Any Graduate",
+      "B.Tech",
+      "B.E.",
+      "BCA"
+    ],
+    "skills": [
+      "Communication",
+      "Troubleshooting",
+      "Email Support"
+    ],
+    "min_year": 2023,
+    "description": "Help customers resolve basic product and account issues.",
+    "salary": "₹2.0–2.7 LPA (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS010",
+    "company": "SampleStack Technologies",
+    "role": "Java Backend Intern",
+    "location": "Remote",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "MCA",
+      "Computer Engineering"
+    ],
+    "skills": [
+      "Core Java",
+      "OOP",
+      "SQL"
+    ],
+    "min_year": 2024,
+    "description": "Work on beginner-friendly backend tasks with mentor guidance.",
+    "salary": "Stipend ₹7,000–10,000/month (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS011",
+    "company": "DemoSecure",
+    "role": "IT Helpdesk Trainee",
+    "location": "Mumbai",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "Any Graduate"
+    ],
+    "skills": [
+      "Windows",
+      "Troubleshooting",
+      "Networking"
+    ],
+    "min_year": 2023,
+    "description": "Provide first-level desktop and application support.",
+    "salary": "₹2.1–2.9 LPA (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS012",
+    "company": "ExampleQA",
+    "role": "Manual Tester",
+    "location": "Nagpur",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "Computer Engineering"
+    ],
+    "skills": [
+      "Manual Testing",
+      "SQL",
+      "Test Cases"
+    ],
+    "min_year": 2024,
+    "description": "Validate web application workflows and record defects.",
+    "salary": "₹2.2–3.0 LPA (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS013",
+    "company": "DemoData Hub",
+    "role": "Junior Data Operations Associate",
+    "location": "Pune",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "B.Sc",
+      "Any Graduate"
+    ],
+    "skills": [
+      "Excel",
+      "SQL",
+      "Data Entry"
+    ],
+    "min_year": 2023,
+    "description": "Maintain data quality and support routine data operations.",
+    "salary": "₹2.0–2.8 LPA (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS014",
+    "company": "SampleWeb Co.",
+    "role": "HTML CSS Developer Intern",
+    "location": "Remote",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "Any Graduate"
+    ],
+    "skills": [
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "JavaScript"
+    ],
+    "min_year": 2023,
+    "description": "Create responsive UI sections and fix styling issues.",
+    "salary": "Stipend ₹6,000–9,000/month (illustrative)",
+    "fee_warning": false
+  },
+  {
+    "id": "NS015",
+    "company": "DemoOps",
+    "role": "Graduate IT Associate",
+    "location": "Pune",
+    "experience": "Fresher",
+    "qualification": [
+      "B.Tech",
+      "B.E.",
+      "BCA",
+      "MCA",
+      "Any Graduate"
+    ],
+    "skills": [
+      "SQL",
+      "Java",
+      "Communication"
+    ],
+    "min_year": 2024,
+    "description": "Entry-level IT operations and application support position.",
+    "salary": "₹2.4–3.2 LPA (illustrative)",
+    "fee_warning": false
+  }
+]
